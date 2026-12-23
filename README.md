@@ -25,5 +25,5 @@ from SigmaHQ, the custom pipeline, output formats, and troubleshooting.
 | 1 | LSASS Dump via Procdump | T1003.001 | Production |
  
 ## Project Structure
-(paste directory tree here)
+
 # detection-as-code
