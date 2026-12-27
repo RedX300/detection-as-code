@@ -13,3 +13,6 @@ attack-range/config/*.yml
 deploy/TA-dac/local/
 .DS_Store
 venv/
+.venv/
+# Attack Range is its own clone. Never commit it here.
+attack_range/
